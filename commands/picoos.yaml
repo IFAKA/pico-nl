@@ -122,6 +122,72 @@ commands:
       - "what commands are there"
       - "show me the options"
 
+  - name: timer
+    examples:
+      - "set a timer"
+      - "start a timer for 10 minutes"
+      - "timer 5 minutes"
+      - "count down 3 minutes"
+      - "set a countdown"
+      - "wake me in 20 minutes"
+      - "tell me when 15 minutes pass"
+      - "put a timer on"
+
+  - name: alarm
+    examples:
+      - "set an alarm"
+      - "wake me up at 7:30"
+      - "alarm at 8:00"
+      - "ring at 18:00"
+      - "set my alarm for tomorrow morning"
+      - "i need an alarm"
+
+  - name: calendar
+    examples:
+      - "show my calendar"
+      - "what is on my schedule"
+      - "add an event"
+      - "open the calendar"
+      - "what do i have planned"
+      - "put a meeting in my calendar"
+
+  - name: note
+    examples:
+      - "take a note"
+      - "write down buy milk"
+      - "note that i owe ana money"
+      - "remember to buy milk"
+      - "remind me to call mom"
+      - "jot this down"
+
+  - name: calc
+    examples:
+      - "calculate 12 times 15"
+      - "what is 7 * 8"
+      - "what is two plus two"
+      - "compute 100 / 4"
+      - "open the calculator"
+      - "how much is 25 + 17"
+
+  - name: stopwatch
+    examples:
+      - "start a stopwatch"
+      - "stopwatch"
+      - "time me"
+      - "measure how long this takes"
+      - "count up"
+
+  - name: web
+    examples:
+      - "search the web"
+      - "look up raspberry pi"
+      - "search for cheap flights"
+      - "open example.com"
+      - "browse the internet"
+      - "google the news"
+      - "read me the news"
+      - "go to wikipedia.org"
+
 none_examples:
   - "what is the weather"
   - "tell me a joke"

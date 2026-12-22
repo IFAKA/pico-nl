@@ -24,5 +24,19 @@
   say: ["ssh to a server", "log in remotely", "connect to a remote machine", "open a shell on my server", "remote shell"]
 - answer: help()
   say: ["help please", "what can you do", "list the commands", "how do i use this", "show help"]
+- answer: timer()
+  say: ["a ten minute timer", "count down from 45 seconds"]
+- answer: alarm()
+  say: ["i want to be woken at 7:00", "new alarm for 22:00"]
+- answer: calendar()
+  say: ["what is planned this week", "add a date to the calendar"]
+- answer: note()
+  say: ["write a reminder", "keep this in my notes"]
+- answer: calc()
+  say: ["what is 45 * 3", "help me add numbers"]
+- answer: stopwatch()
+  say: ["give me a stopwatch", "time this run"]
+- answer: web()
+  say: ["search online for recipes", "open bbc.com"]
 - answer: none
   say: ["what is the weather today", "tell me about dogs", "i am tired", "can you cook dinner", "turn on the music", "who won the game", "write me a poem", "good night", "buy milk", "how far is the moon"]

@@ -48,7 +48,7 @@ help|show me the commands
 -|how tall is mount everest
 -|play some music
 -|call my mother
--|set a timer for ten minutes
+timer|set a timer for ten minutes
 -|turn on the light in the kitchen
 -|write a poem about the sea
 -|what is the meaning of life
@@ -62,9 +62,16 @@ help|show me the commands
 -|open the garage door
 -|how do i bake bread
 -|what day is it tomorrow
--|remind me to buy milk
+note|remind me to buy milk
 -|how are you
 -|what is your name
--|calculate 12 times 15
--|read me the news
+calc|calculate 12 times 15
+web|read me the news
 -|i like pizza
+timer|set a 25 minute timer
+alarm|wake me up at 6:30 tomorrow
+calendar|show me the calendar
+calc|what is 6 * 7
+stopwatch|start the stopwatch
+web|search for pico projects
+note|take a note buy bread

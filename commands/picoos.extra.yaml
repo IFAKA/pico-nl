@@ -150,6 +150,20 @@
     - "what are my options"
     - "help me"
     - "what do you understand"
+- answer: timer()
+  say: ["timer for two minutes please", "i need a countdown", "start counting down 30 seconds", "ping me in an hour", "time my eggs for 7 minutes"]
+- answer: alarm()
+  say: ["put an alarm at 06:45", "wake me at 9:00", "alarm please", "make it ring at 12:15", "create an alarm"]
+- answer: calendar()
+  say: ["my agenda", "show this month", "schedule an appointment", "upcoming events", "calendar please"]
+- answer: note()
+  say: ["save a note", "make a note of this", "add to my notes", "show my notes", "open my notes"]
+- answer: calc()
+  say: ["do some math", "13 + 29", "work out 9 * 9", "solve this sum", "calculator"]
+- answer: stopwatch()
+  say: ["open the stopwatch", "i want to time a lap", "start timing", "run a chronometer", "chrono please"]
+- answer: web()
+  say: ["find information about cats", "look this up online", "visit a website", "web search python", "open a web page"]
 - answer: none
   say:
     - "whats the weather"
@@ -163,8 +177,6 @@
     - "tell me a story"
     - "open the door"
     - "call my mom"
-    - "set an alarm"
-    - "what is two plus two"
     - "turn off the lights"
     - "i like cats"
     - "how many files are in the world"
