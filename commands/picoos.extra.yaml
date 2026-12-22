@@ -29,6 +29,18 @@
     - "leave wifi"
 - answer: wifi_state()
   say:
+    - "have i got wifi"
+    - "got internet"
+    - "have we got a connection"
+    - "is the net up"
+    - "is the internet working"
+    - "do i have wifi"
+    - "do i have internet"
+    - "am i connected"
+    - "is wifi on"
+    - "did the network drop"
+    - "why is there no internet"
+    - "which network am i on"
     - "whats my ip"
     - "do i have internet"
     - "am i on wifi"
@@ -53,6 +65,10 @@
     - "see if the site responds"
 - answer: list_files()
   say:
+    - "what files do i have"
+    - "show my stuff"
+    - "whats in this folder"
+    - "what have i saved"
     - "show files"
     - "whats here"
     - "what do i have saved"
@@ -109,6 +125,13 @@
     - "make a new text file"
 - answer: time()
   say:
+    - "what day are we"
+    - "tell me the hour"
+    - "what hour is it"
+    - "wat time is it"
+    - "what is today's date"
+    - "which day is today"
+    - "got the time"
     - "time"
     - "whats the time"
     - "tell me the time"
@@ -119,6 +142,9 @@
     - "what time is it now"
 - answer: video()
   say:
+    - "i want to watch something"
+    - "put a video on"
+    - "show me a youtube clip about cats"
     - "i wanna see a vid"
     - "show me a video"
     - "play youtube"
@@ -142,6 +168,9 @@
     - "connect to a machine by ssh"
 - answer: help()
   say:
+    - "what can you do"
+    - "what can i say"
+    - "i dont know what to type"
     - "what can i do here"
     - "how does this work"
     - "i need help"
@@ -151,19 +180,19 @@
     - "help me"
     - "what do you understand"
 - answer: timer()
-  say: ["timer for two minutes please", "i need a countdown", "start counting down 30 seconds", "ping me in an hour", "time my eggs for 7 minutes"]
+  say: ["give me five minutes then beep", "tell me when 10 minutes pass", "beep in 3 minuts", "timmer 20 min", "let me know in half an hour", "countdown 90 seconds", "timer for two minutes please", "i need a countdown", "start counting down 30 seconds", "ping me in an hour", "time my eggs for 7 minutes"]
 - answer: alarm()
-  say: ["put an alarm at 06:45", "wake me at 9:00", "alarm please", "make it ring at 12:15", "create an alarm"]
+  say: ["get me up at 8", "i have to wake up at 6:30", "wake me up tomorow at 7", "beep at 18:00", "alert me at five pm", "set alarm 7 30", "put an alarm at 06:45", "wake me at 9:00", "alarm please", "make it ring at 12:15", "create an alarm"]
 - answer: calendar()
-  say: ["my agenda", "show this month", "schedule an appointment", "upcoming events", "calendar please"]
+  say: ["what do i have this week", "am i busy tomorrow", "anything planned today", "what is on friday", "my plans for this month", "do i have something on monday", "add a meeting on tuesday", "what day is the 25th", "my agenda", "show this month", "schedule an appointment", "upcoming events", "calendar please"]
 - answer: note()
-  say: ["save a note", "make a note of this", "add to my notes", "show my notes", "open my notes"]
+  say: ["don't let me forget to feed the cat", "make sure i remember the passport", "dont let me forget the bread", "dont let me forget the milk", "don't forget the keys", "write down that i need eggs", "jot down call the bank", "i need to remember the dentist", "keep in mind i owe ana 5", "rember to water the plants", "put coffee on my list", "save a note", "make a note of this", "add to my notes", "show my notes", "open my notes"]
 - answer: calc()
-  say: ["do some math", "13 + 29", "work out 9 * 9", "solve this sum", "calculator"]
+  say: ["what's 12 divided by 4", "whats 100 minus 37", "how much is 15 plus 27", "what is 6 times 7", "half of 90", "add 3 and 4", "how much is 20 percent of 80", "do some math", "13 + 29", "work out 9 * 9", "solve this sum", "calculator"]
 - answer: stopwatch()
-  say: ["open the stopwatch", "i want to time a lap", "start timing", "run a chronometer", "chrono please"]
+  say: ["clock how long i cook", "count how long this takes", "measure my time", "time me", "start the crono", "open the stopwatch", "i want to time a lap", "start timing", "run a chronometer", "chrono please"]
 - answer: web()
-  say: ["find information about cats", "look this up online", "visit a website", "web search python", "open a web page"]
+  say: ["google pico projects", "look up the weather in madrid", "find info about otters", "who is ada lovelace", "open wikipedia.org", "i want to read the news", "seach for cheap flights", "find information about cats", "look this up online", "visit a website", "web search python", "open a web page"]
 - answer: none
   say:
     - "whats the weather"
