@@ -14,3 +14,7 @@ The caller (picoos `do WORDS`) maps the name to a shell line and decides what ma
 Free text (file names, hosts, wifi names) is not a slot: tinycue slots are value lists or numbers only,
 so the OS lifts those words out with rules.
 To add an action: write sentences in `commands/`, `make model` (needs `pip install tinycue` in `.venv`), add cases, `make test`.
+
+## Support
+
+If this project helps you, you can support it on Ko-fi: https://ko-fi.com/zfaka
