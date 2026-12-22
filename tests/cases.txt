@@ -75,3 +75,7 @@ calc|what is 6 * 7
 stopwatch|start the stopwatch
 web|search for pico projects
 note|take a note buy bread
+find_text|where did i jot the plumber number
+find_text|which file has the recipe for soup
+find_text|search my notes for passport
+find_text|did i write anything about the landlord

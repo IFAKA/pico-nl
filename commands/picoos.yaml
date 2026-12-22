@@ -188,6 +188,19 @@ commands:
       - "read me the news"
       - "go to wikipedia.org"
 
+  - name: find_text
+    examples:
+      - "where did i write about the dentist"
+      - "which file mentions the password"
+      - "search my files for milk"
+      - "search my notes for the meeting"
+      - "find the note about taxes"
+      - "where did i save the recipe"
+      - "which note says passport"
+      - "find it in my files"
+      - "look in my files for the address"
+      - "where is the word invoice"
+
 none_examples:
   - "what is the weather"
   - "tell me a joke"

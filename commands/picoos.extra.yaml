@@ -211,3 +211,15 @@
     - "how many files are in the world"
     - "play me some jazz"
     - "send an email"
+- answer: find_text()
+  say:
+    - "where did i mention the car"
+    - "what file has the wifi code"
+    - "find text in my documents"
+    - "search inside my files"
+    - "which document talks about the trip"
+    - "where did i put the phone number"
+    - "look through my notes for rent"
+    - "did i write something about insurance"
+    - "find where i wrote batteries"
+    - "search my stuff for the booking"

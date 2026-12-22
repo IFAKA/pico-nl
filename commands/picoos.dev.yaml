@@ -40,3 +40,5 @@
   say: ["search online for recipes", "open bbc.com"]
 - answer: none
   say: ["what is the weather today", "tell me about dogs", "i am tired", "can you cook dinner", "turn on the music", "who won the game", "write me a poem", "good night", "buy milk", "how far is the moon"]
+- answer: find_text()
+  say: ["where did i note the meeting", "which file talks about taxes", "search my documents for pizza", "find the word dentist in my notes", "did i save anything about flights"]
