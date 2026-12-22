@@ -15,6 +15,10 @@ Free text (file names, hosts, wifi names) is not a slot: tinycue slots are value
 so the OS lifts those words out with rules.
 To add an action: write sentences in `commands/`, `make model` (needs `pip install tinycue` in `.venv`), add cases, `make test`.
 
+## License
+
+MIT ([LICENSE](LICENSE)). `src/tinycue.*` and `src/model_data.*` come from tinycue, Apache-2.0 ([license](src/LICENSE.tinycue)).
+
 ## Support
 
 If this project helps you, you can support it on Ko-fi: https://ko-fi.com/zfaka
