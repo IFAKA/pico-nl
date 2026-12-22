@@ -1,7 +1,7 @@
 # nl
 A typed sentence in, the name of one action out. Offline, no network, no text generation.
 Uses [tinycue](https://github.com/avionicharshit-byte/tinycue) (Apache-2.0): a linear classifier over word and
-character n-grams, 215 to 465 KB in flash, 17 KB of RAM. It says "unsure" instead of guessing.
+character n-grams, 175 KB in flash (4096-slot table), 17 KB of RAM. It says "unsure" instead of guessing.
 
 `nl_intent("am i online")` -> `"wifi_state"`, or `NULL` when unsure or not a command (`src/nl.h`).
 The caller (picoos `do WORDS`) maps the name to a shell line and decides what may run by itself.
@@ -9,7 +9,7 @@ The caller (picoos `do WORDS`) maps the name to a shell line and decides what ma
 - `commands/`: the actions (13) with example sentences, an extra training set and a dev set.
 - `src/`: the C code the OS builds. `tinycue.*` and `model_data.*` are generated: `make model`.
 - `make test`: runs the C code on `tests/cases.txt` (sentences never used for training; "-" must stay quiet).
-  Last run: 39 of 45 right, 0 wrong, 25 of 25 non-commands quiet.
+  Last run: 50 of 56 right, 0 wrong, 21 of 21 non-commands quiet.
 
 Free text (file names, hosts, wifi names) is not a slot: tinycue slots are value lists or numbers only,
 so the OS lifts those words out with rules.

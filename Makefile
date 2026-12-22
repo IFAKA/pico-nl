@@ -7,7 +7,7 @@ SRC = src/nl.c src/tinycue.c src/model_data.c
 # the model: train on commands/, export the C files into src/
 model: $(TINYCUE)
 	$(TINYCUE) doctor commands/picoos.yaml --extra commands/picoos.extra.yaml --dev commands/picoos.dev.yaml
-	$(TINYCUE) train commands/picoos.yaml --extra commands/picoos.extra.yaml --dev commands/picoos.dev.yaml -o build/model
+	$(TINYCUE) train commands/picoos.yaml --extra commands/picoos.extra.yaml --dev commands/picoos.dev.yaml --table-size 4096 -o build/model
 	$(TINYCUE) export build/model -o build/device --with-runtime
 	cp build/device/tinycue.c build/device/tinycue.h build/device/model_data.c build/device/model_data.h src/
 
