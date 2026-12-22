@@ -1,0 +1,28 @@
+- answer: wifi_join()
+  say: ["get online please", "connect me to wifi", "i would like internet", "wifi connect", "can you join the wireless"]
+- answer: wifi_leave()
+  say: ["turn the wifi off", "disconnect from the network", "i do not want wifi now", "go off the net", "wifi down"]
+- answer: wifi_state()
+  say: ["am i connected to the internet", "show me my address", "is the network ok", "wifi state", "what ip am i on"]
+- answer: ping()
+  say: ["can you ping a host", "check that the server is up", "does the site answer", "is it reachable", "test a host"]
+- answer: list_files()
+  say: ["what files are here", "list my files", "show the folder", "which files exist", "show me my stuff"]
+- answer: remove()
+  say: ["delete this", "remove a file", "i want to erase a file", "throw that file away", "delete the note"]
+- answer: rename()
+  say: ["rename this file", "change its name", "i want a new name for the file", "mv it", "rename the document"]
+- answer: mkdir()
+  say: ["create a folder", "make a new folder", "i want a new directory", "add a directory", "new folder please"]
+- answer: edit()
+  say: ["edit a note", "open the editor please", "i want to write a file", "start editing", "let me change a file"]
+- answer: time()
+  say: ["what is the time", "how long have you been up", "show the time", "time please", "tell me the uptime"]
+- answer: video()
+  say: ["play a youtube video", "i want a video", "find me a video", "watch youtube", "show a clip"]
+- answer: ssh()
+  say: ["ssh to a server", "log in remotely", "connect to a remote machine", "open a shell on my server", "remote shell"]
+- answer: help()
+  say: ["help please", "what can you do", "list the commands", "how do i use this", "show help"]
+- answer: none
+  say: ["what is the weather today", "tell me about dogs", "i am tired", "can you cook dinner", "turn on the music", "who won the game", "write me a poem", "good night", "buy milk", "how far is the moon"]

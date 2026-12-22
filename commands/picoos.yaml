@@ -1,0 +1,132 @@
+# First draft for tinycue: typed sentences -> one picoos action.
+# Free text (file names, hosts, wifi names) is NOT a slot: tinycue only has value-list and number slots.
+# The OS lifts those words out with plain rules after the action is chosen.
+
+language: [en]
+
+slots:
+  count:
+    type: number
+    min: 1
+    max: 999
+
+commands:
+  - name: wifi_join
+    examples:
+      - "connect to wifi"
+      - "join my wifi"
+      - "get me online"
+      - "turn on wifi"
+      - "wifi please"
+      - "connect me to the internet"
+      - "wifi on"
+      - "join the network"
+
+  - name: wifi_leave
+    examples:
+      - "disconnect wifi"
+      - "turn off wifi"
+      - "wifi off"
+      - "leave the network"
+      - "go offline"
+      - "stop the wifi"
+
+  - name: wifi_state
+    examples:
+      - "am i online"
+      - "wifi status"
+      - "is the wifi connected"
+      - "what is my ip"
+      - "show my ip address"
+      - "am i connected"
+
+  - name: ping
+    examples:
+      - "ping google"
+      - "is that server up"
+      - "can you reach a host"
+      - "check if a site answers"
+      - "ping this address"
+      - "test the connection to a host"
+
+  - name: list_files
+    examples:
+      - "show my files"
+      - "list files"
+      - "what files do i have"
+      - "what is in this folder"
+      - "ls"
+      - "show the directory"
+      - "list the folder"
+
+  - name: remove
+    examples:
+      - "delete a file"
+      - "remove this file"
+      - "get rid of that file"
+      - "erase the file"
+      - "delete the folder"
+      - "trash that"
+
+  - name: rename
+    examples:
+      - "rename a file"
+      - "change the name of a file"
+      - "move this file to another name"
+      - "call this file something else"
+
+  - name: mkdir
+    examples:
+      - "make a folder"
+      - "create a directory"
+      - "new folder"
+      - "make a new directory"
+
+  - name: edit
+    examples:
+      - "edit a file"
+      - "open the editor"
+      - "let me write a note"
+      - "open this file to edit"
+      - "write something in a file"
+      - "new note"
+
+  - name: time
+    examples:
+      - "what time is it"
+      - "how long has it been running"
+      - "show uptime"
+      - "what is the time"
+
+  - name: video
+    examples:
+      - "play a video"
+      - "search youtube"
+      - "watch something"
+      - "find a video"
+      - "i want to watch a video"
+      - "youtube"
+
+  - name: ssh
+    examples:
+      - "connect to a server"
+      - "ssh into a machine"
+      - "log in to a server"
+      - "open a remote shell"
+      - "connect to my server"
+
+  - name: help
+    examples:
+      - "help"
+      - "what can you do"
+      - "what commands are there"
+      - "show me the options"
+
+none_examples:
+  - "what is the weather"
+  - "tell me a joke"
+  - "how are you"
+  - "write me a poem"
+  - "who is the president"
+  - "turn on the kitchen light"
+  - "play some music"

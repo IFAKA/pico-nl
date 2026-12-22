@@ -1,0 +1,70 @@
+wifi_join|could you please connect me to the wifi
+wifi_join|i want to be online
+wifi_join|wifi on please
+wifi_join|link up to my router
+wifi_leave|turn wifi off please
+wifi_leave|i want to disconnect from the wifi
+wifi_leave|take me offline
+wifi_leave|stop using the network
+wifi_state|do i have an ip address
+wifi_state|am i online right now
+wifi_state|is my wifi working
+wifi_state|check my network
+ping|ping google.com
+ping|can you check whether that host answers
+ping|is the server responding
+ping|test the link to a machine
+list_files|what files are on this disk
+list_files|show me everything saved
+list_files|list the files please
+list_files|show what is in the folder
+remove|delete the file notes
+remove|please remove that file
+remove|i want to delete a file
+remove|erase my note
+rename|rename notes to todo
+rename|change the name of that file
+rename|i want to rename a file
+mkdir|make a folder called logs
+mkdir|create a new directory please
+mkdir|i need a new folder
+edit|edit the file notes
+edit|open the editor
+edit|let me write a note
+edit|i want to edit a file
+time|what time is it
+time|how long have you been running
+video|play a video
+video|i want to watch a youtube video
+video|search youtube for cats
+ssh|ssh into my server
+ssh|log in to another computer
+ssh|connect to a remote host
+help|help
+help|what can i type here
+help|show me the commands
+-|what is the weather like
+-|tell me a joke
+-|how tall is mount everest
+-|play some music
+-|call my mother
+-|set a timer for ten minutes
+-|turn on the light in the kitchen
+-|write a poem about the sea
+-|what is the meaning of life
+-|good morning
+-|thank you
+-|who is the president
+-|order a pizza
+-|send a message to john
+-|translate this to french
+-|i am bored
+-|open the garage door
+-|how do i bake bread
+-|what day is it tomorrow
+-|remind me to buy milk
+-|how are you
+-|what is your name
+-|calculate 12 times 15
+-|read me the news
+-|i like pizza
