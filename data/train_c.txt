@@ -1,0 +1,280 @@
+make_folder|i need one folder with name taxes
+make_folder|one folder with the name music please
+make_folder|i need a folder with name pictures
+make_folder|need new folder name it bills
+make_folder|create me one directory with name old stuff
+make_folder|a folder for my recipes
+list_files|show me what is there
+list_files|what is there
+list_files|what is in there
+list_files|what do we have here
+list_files|show what there is inside
+list_files|and tell me what is inside
+read_file|show it to me
+read_file|show it
+read_file|open it
+read_file|let me read it
+read_file|show me that file
+read_file|what does it say
+read_file|read it to me
+edit_file|let me change it
+edit_file|edit it
+edit_file|i want to write in it
+delete_file|delete it
+delete_file|remove it
+delete_file|get rid of it
+delete_file|erase that
+delete_file|i dont need it anymore delete it
+copy_file|copy it into photos
+copy_file|copy it to work
+copy_file|make a copy of it
+rename_file|move it into photos
+rename_file|call it final.txt
+rename_file|rename it to final.txt
+rename_file|move it there
+share|send it to my phone
+share|pass it to the phone
+share|send it to my mobile
+run_program|run it
+run_program|start it
+go_folder|go into it
+go_folder|go inside it
+go_folder|enter there
+darker|i want the screen more dark
+darker|make the screen dark
+darker|screen darker please
+darker|too much light
+darker|turn the brightness down
+darker|turn down the brightness
+darker|lower the light a bit
+brighter|i want the screen more bright
+brighter|make the screen more light
+brighter|turn the brightness up
+brighter|turn up the brightness
+memory|how much space is used in memory
+open_notes|what are my notes
+open_notes|show me what i noted
+open_notes|let me see the notes i have
+play_again|play it again
+play_again|again that song
+repeat|do that again
+repeat|do it once more
+repeat|do it again
+list_alarms|what alarms do i have
+list_alarms|do i have any alarm
+stop_timer|stop the timer
+stop_alarm|delete my alarm
+stop_alarm|turn off the alarm
+stop_alarm|remove my alarm for tomorrow
+read_mail|do i have new mail
+read_mail|any new mail
+open_mail|read my last email
+write_mail|send an email to john
+sound_connect|connect my headphones
+sound_connect|connect the headphones
+keyboard_connect|is my keyboard connected
+telegram|read my telegram messages
+telegram|did mom write me on telegram
+update|update the system
+web_search|who won the world cup
+web_search|how long until christmas
+web_search|what is the capital of japan
+web_search|how do i cook an egg
+web_search|is it going to rain tomorrow
+music|i am bored play something fun
+music|play me something relaxing
+music|i want music
+video|i want to see how to tie a tie
+timer|wake me up in twenty minutes
+timer|remind me in ten minutes to take the pizza out
+timer|remember me in 5 minutes the oven
+alarm|remember me at 5 to call dad
+alarm|remind me tomorrow at 9 to pay the bill
+alarm|at 7 wake me up
+add_event|on friday i have dentist at 5
+add_event|tomorrow at 6 i have a party
+add_event|save the date 3 march wedding of ana
+add_note|remind me to buy milk
+add_note|write a note that says call mom tomorrow
+add_note|dont let me forget the keys
+wifi_state|do i have internet
+wifi_state|does the wifi work
+wifi_state|is the internet working
+none|what are you
+none|who made you
+none|i am hungry
+none|turn on the tv
+none|it is cold in here
+none|send a letter to my aunt by post
+none|are you alive
+none|can you hear me
+none|i need a holiday
+none|you are slow
+go_folder|go to photos
+go_folder|go to trips
+go_folder|move to the folder work
+edit_file|write a new file
+none|call my mother
+none|call my dad on the phone
+none|phone the doctor
+none|ring my sister
+none|i am so tired
+none|i am very tired today
+none|what a long day today
+none|today was a bad day
+none|buy me a ticket for the train
+none|buy me new shoes
+none|order me some food
+none|book me a table for two
+none|book a flight to rome
+none|heat the oven
+none|water the plants
+none|walk the dog
+none|feed the cat
+none|my cat is hungry
+none|i have hunger
+none|i am thirsty
+none|i am cold
+none|open the window
+none|close the door
+none|lock the car
+none|open the front door
+none|turn off the tv
+none|turn on the heating
+none|turn off the lights
+none|turn on the lamp
+none|switch on the fan
+none|start the washing machine
+none|start the car
+none|make me a sandwich
+none|make me a coffee
+none|make dinner
+none|cook something for me
+none|clean my room
+none|do my homework
+none|write a poem
+none|write me a love letter
+none|write a song for me
+none|sing me a song
+none|tell me a story
+none|tell me something funny
+none|say something nice
+none|you are great
+none|you are stupid
+none|well done
+none|good job
+none|thanks a lot
+none|thank you so much
+none|good night
+none|see you tomorrow
+none|bye
+none|hello there
+none|how was your day
+none|how old are you
+none|do you like me
+none|do you like music
+none|do you sleep
+none|are you a robot
+none|what do you think about life
+none|do you believe in ghosts
+none|i miss my family
+none|i love my dog
+none|i hate mondays
+none|my boss is angry
+none|my friend is coming later
+none|my brother lives in spain
+none|we went to the beach yesterday
+none|the food was very good
+none|the movie was too long
+none|this is so cool
+none|that is not fair
+none|what a beautiful day
+none|it is raining again
+none|i dont feel well
+none|my head hurts
+none|i am going to bed
+none|i need to sleep
+none|i will go to the gym later
+none|maybe tomorrow
+none|i dont know
+none|no idea
+none|never mind
+none|forget about it all
+none|text my wife that i am late
+none|call a taxi
+none|pay my rent
+none|transfer money to luis
+none|take a photo of me
+none|take a selfie
+none|drive me home
+none|fix my bike
+none|charge my phone
+none|find my keys
+none|where are my glasses
+none|teach me to dance
+none|translate this to french
+none|marry me
+none|lol
+none|hahaha
+none|ok
+none|yes
+none|no
+none|hmm
+none|wow
+none|never mind that
+none|nevermind
+none|ok nevermind
+none|forget it
+none|nothing
+music|yo put some rap on
+music|gimme some music
+music|throw on some beats
+pictures|gimme pics of dogs
+pictures|some pics of paris
+video|gimme a video about space
+video|vids of cats
+calc|whats 15% of 80
+calc|whats 12 plus 5
+date|whats the time
+date|whats the date
+date|time?
+web_search|whats the weather in rome
+web_search|google the weather in paris
+web_search|google how to tie a tie
+list_files|whats in here
+list_files|whats in this folder
+open_mail|whats in my last mail
+repeat|do the last command again
+repeat|run the previous command once more
+repeat|same command again
+none|purchase a phone case for me
+none|order me new headphones on amazon
+none|buy tickets for the concert
+none|compose a poem for my mom
+none|write a love song for me
+read_file|what's written in my shopping.txt
+read_file|whats written in the letter.txt
+rename_file|notes.md should go to the school folder
+rename_file|photo.jpg belongs in the holiday folder
+alarm|ring me at quarter past six
+alarm|ring me at 8 i have to call the doctor
+timer|give me a heads up in 5 minutes
+timer|heads up in 10 minutes
+pictures|show me images of small kitchens
+none|how are you
+none|hello how are you
+none|hey how is it going
+none|how do you feel
+none|how was your day
+web_search|how do i bake bread
+web_search|how do i cook an egg
+web_search|how long does it take to boil potatoes
+list_alarms|is something counting down
+list_alarms|is there a countdown running
+help|list what i can do here
+help|what things can i do with you
+help|show me the things this computer can do
+list_files|show what is left
+list_files|whats left here
+list_files|show me what remains
+wifi_state|change to another wifi

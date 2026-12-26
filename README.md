@@ -1,23 +1,29 @@
 # nl
-A typed sentence in, the name of one action out. Offline, no network, no text generation.
-Uses [tinycue](https://github.com/avionicharshit-byte/tinycue) (Apache-2.0): a linear classifier over word and
-character n-grams, 175 KB in flash (4096-slot table), 17 KB of RAM. It says "unsure" instead of guessing.
+A typed sentence in, the name of one action out ("copy todo.txt to work" -> `copy_file`). Offline: no network, no text generation.
+A table of 4096 x 57 small weights (233 KB of flash, about 1 KB of RAM) over words, word pairs and letter groups; the trainer is one C file and takes about a second.
 
-`nl_intent("am i online")` -> `"wifi_state"`, or `NULL` when unsure or not a command (`src/nl.h`).
-The caller (picoos `do WORDS`) maps the name to a shell line and decides what may run by itself.
+`nl_guess(sentence, &g)` gives the best and the second action with percents (`src/nl.h`); `none` = not an order.
+picoos (`src/words.c` there) cuts a sentence into orders, finds the details and writes the command lines. It also uses `nl_words` and `nl_known` to mend typing slips.
 
-- `commands/`: the actions (13) with example sentences, an extra training set and a dev set.
-- `src/`: the C code the OS builds. `tinycue.*` and `model_data.*` are generated: `make model`.
-- `make test`: runs the C code on `tests/cases.txt` (sentences never used for training; "-" must stay quiet).
-  Last run: 50 of 56 right, 0 wrong, 21 of 21 non-commands quiet.
+- `data/ACTIONS.md`: the actions. `data/train_*.txt`: `action|sentence`, what it learns from. `data/known.txt`: made by `train/known.py`, real words that must not be mended.
+- `data/dev.txt`, `data/exam*.txt`: `sentence => command line`, never learnt from (`train/clean.awk` takes them out).
+- `make model` (needs the picoos repo at `OS=../os`) learns again and writes `src/model_data.c`; `make test` runs `tests/cases.txt`.
 
-Free text (file names, hosts, wifi names) is not a slot: tinycue slots are value lists or numbers only,
-so the OS lifts those words out with rules.
-To add an action: write sentences in `commands/`, `make model` (needs `pip install tinycue` in `.venv`), add cases, `make test`.
+To add an action: a line in `ACTIONS.md`, 50 or more sentences in a `train_*.txt`, `make model`, then its command line in picoos.
+
+## Exams
+Whole orders right (every line and detail), first try, 180 orders and 20 non-orders each, a quarter or more with typing slips. After each one its causes were fixed, so a second try is not blind.
+
+| exam | first try | after fixing | non-orders quiet, first try |
+|---|---|---|---|
+| exam2 (hurried, slang) | 135 | 177 | 17 |
+| exam3 | 154 | 175 | 19 |
+| exam4 | 161 (14 of its lines were also learnt from) | 174 | 20 |
+| exam5 | 157 | 171 | 20 |
 
 ## License
 
-MIT ([LICENSE](LICENSE)). `src/tinycue.*` and `src/model_data.*` come from tinycue, Apache-2.0 ([license](src/LICENSE.tinycue)).
+MIT ([LICENSE](LICENSE)).
 
 ## Support
 

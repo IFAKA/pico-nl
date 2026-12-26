@@ -1,0 +1,1500 @@
+list_files|yo what files i got
+list_files|gimme the files here
+list_files|whats in this folder
+list_files|this folder is a mess, whats in it
+list_files|show me whats inside recipes
+list_files|lemme see the stuff in here
+list_files|files pls
+list_files|list of files in projects
+list_files|what do i have in this dir
+list_files|whats lying around here
+list_files|anything in the drafts folder
+list_files|show me everything thats in here
+list_files|u got a list of my files
+list_files|peek inside the tax folder
+list_files|whats sitting in backup
+list_files|i wanna see all the files
+list_files|what is there in this folder
+list_files|can you tell me which files are here
+list_files|contents of music-ideas
+list_files|dump the folder listing
+list_files|so many files probably, lemme look at them
+list_files|whats in vacation
+list_files|file listing now
+list_files|did i leave anything in tmp
+list_files|what all is here
+list_files|show folder contents
+list_files|names of the files in school
+list_files|is there stuff inside the garden folder
+list_files|hows the content of this directory looking
+list_files|which files live in work
+list_files|run through the files for me
+list_files|ls the invoices one
+list_files|i forgot what i saved in here, show me
+list_files|is notes.txt even here, show the files
+list_files|empty or not, the folder called scratch
+list_files|inside of archive, what is
+list_files|let me view all things on this folder
+list_files|gotta check which files exist here
+list_files|whats under photos-raw
+list_files|display the files of kitchen
+list_files|how many files u see here, show em
+list_files|show the directory
+list_files|everything in this place pls
+list_files|what files are inside of old-stuff
+list_files|give me look at the folder lab
+list_files|whats stored in the root of this one
+list_files|i need the file list from reports
+list_files|any files around
+list_files|show me the contents of the folder band
+list_files|pls the files of this folder
+go_folder|go into recipes
+go_folder|hop into the projects folder
+go_folder|cd work pls
+go_folder|take me to drafts
+go_folder|jump in the garden folder
+go_folder|go back
+go_folder|back up one level
+go_folder|take me home
+go_folder|lemme get into school
+go_folder|move me over to archive
+go_folder|i wanna be in the lab folder
+go_folder|enter vacation
+go_folder|step inside tax-2025
+go_folder|go up
+go_folder|get me out of this folder
+go_folder|head over to music-ideas
+go_folder|switch to the backup dir
+go_folder|dive into photos-raw
+go_folder|open the folder called band
+go_folder|home pls
+go_folder|return to the previous folder
+go_folder|go one up from here
+go_folder|bring me into kitchen
+go_folder|im done in here, go outside
+go_folder|change directory to reports
+go_folder|pop into scratch real quick
+go_folder|we go to invoices now
+go_folder|can u put me inside old-stuff
+go_folder|slide over to the thesis folder
+go_folder|i want to go on the folder travel
+go_folder|back to the top folder
+go_folder|go to my home directory
+go_folder|lets work in the robot folder
+go_folder|leave this folder
+go_folder|wanna go inside letters
+go_folder|get inside the folder of games
+go_folder|cd up one pls
+go_folder|jump back home
+go_folder|yo go to tmp
+go_folder|please to enter in the documents
+go_folder|teleport me to sketches
+go_folder|climb out of here
+go_folder|move into the subfolder old
+go_folder|im in the wrong place, take me to taxes
+go_folder|gotta be in novel for this
+go_folder|walk into the diary folder
+go_folder|get back to the parent
+go_folder|change to folder wedding
+go_folder|now inside the directory clients
+go_folder|go there, to the pics folder
+where_folder|where am i
+where_folder|which folder is this
+where_folder|whats the current dir
+where_folder|what folder am i in rn
+where_folder|tell me where i am
+where_folder|im lost, where is this
+where_folder|current path pls
+where_folder|pwd
+where_folder|which directory am i sitting in
+where_folder|whats this folder called
+where_folder|am i still in work or what
+where_folder|am i in the home folder
+where_folder|show the path of here
+where_folder|where the heck did i end up
+where_folder|what place is this folder
+where_folder|u know which folder we are in
+where_folder|i dont remember where i went
+where_folder|full path of where i am
+where_folder|name of the current folder
+where_folder|in which folder i am now
+where_folder|where are we
+where_folder|did that cd work, where am i now
+where_folder|is this the projects folder
+where_folder|my location in the folders
+where_folder|gimme the current directory
+where_folder|say the folder im on
+where_folder|what dir
+where_folder|hows this place named
+where_folder|where did you take me
+where_folder|which folder i have open now
+where_folder|print working directory
+where_folder|can you say me what is this directory
+where_folder|wait is this backup or archive im in
+where_folder|whereabouts am i in the file tree
+where_folder|just the path pls
+where_folder|the folder im standing in, which one
+where_folder|current folder
+where_folder|lemme know where i am before i delete stuff
+where_folder|what is my position in the directories
+where_folder|how deep am i in folders
+where_folder|this is which folder
+where_folder|i need to know the dir im in
+where_folder|yo where we at
+where_folder|are we inside recipes right now
+where_folder|tell the actual folder
+where_folder|whats the path to here
+where_folder|which dir is active
+where_folder|where exactly is this prompt
+where_folder|folder name of here pls
+where_folder|did i leave the drafts folder or still there
+read_file|show me whats in shopping.txt
+read_file|read todo.txt
+read_file|cat recipe.md
+read_file|what does letter.txt say
+read_file|lemme see ideas.txt
+read_file|gimme the text of plan.txt
+read_file|open diary.txt just to read
+read_file|whats written in poem.txt
+read_file|print out budget.csv
+read_file|u read me readme
+read_file|whats inside the file rules.txt
+read_file|i wanna read chapter3.txt
+read_file|show the contents of wifi-help.txt
+read_file|display packing.txt
+read_file|let me look at invoice-44.txt
+read_file|the lyrics file, show what it says
+read_file|peek at secrets.txt no changes
+read_file|type out log.txt on screen
+read_file|what did i put in gifts.txt
+read_file|give me a read of speech.txt
+read_file|just view config.ini
+read_file|i need to see the text of address.txt
+read_file|pull up minutes.txt so i can read it
+read_file|what says the file homework.txt
+read_file|spit out hello.bas
+read_file|show me schedule dot txt
+read_file|go through contract.txt for me
+read_file|whats the content of seeds.txt
+read_file|quick look at movies.txt
+read_file|read me the file grandma-soup
+read_file|view story draft without editing
+read_file|whats in passwords-hint.txt
+read_file|put todo-monday.txt on the screen
+read_file|i forgot what menu.txt says
+read_file|dump main.c to the screen
+read_file|can you to show me the file essay
+read_file|report.txt, what it contains
+read_file|open up changelog and let me read
+read_file|yo whats in that bikeparts.txt
+read_file|scroll me through manual.txt
+read_file|is there the phone number inside dentist.txt, show the file
+read_file|text of mom-birthday.txt pls
+read_file|output of the file results.txt
+read_file|read it to me, trip.md
+read_file|let see the file of the workout plan.txt
+read_file|check what quotes.txt says
+read_file|show lines of data.log
+read_file|tell me what the file cheatsheet has
+read_file|contents of warranty.txt
+read_file|i wanna see inside draft2.txt
+edit_file|edit todo.txt
+edit_file|open shopping.txt so i can change it
+edit_file|tweak recipe.md
+edit_file|i gotta fix a typo in letter.txt
+edit_file|lemme modify plan.txt
+edit_file|new file called ideas.txt
+edit_file|write a new file story.txt
+edit_file|start a fresh doc named speech
+edit_file|change some lines in budget.csv
+edit_file|open the editor on config.ini
+edit_file|i wanna write in diary.txt
+edit_file|update the text of readme
+edit_file|make changes to poem.txt
+edit_file|fix up chapter3.txt
+edit_file|rewrite intro.txt
+edit_file|create a file hello.bas and let me type
+edit_file|add a few lines into packing.txt with the editor
+edit_file|the menu.txt is wrong, let me correct it
+edit_file|pull up essay in the editor
+edit_file|gimme editor for main.c
+edit_file|i need to type something into rules.txt
+edit_file|alter schedule.txt
+edit_file|work on my novel.txt
+edit_file|can u open invoice-44.txt for editing
+edit_file|i want to change the file address.txt
+edit_file|compose a new file named cover-letter
+edit_file|hop in and revise contract.txt
+edit_file|lyrics.txt needs some rework
+edit_file|blank file gardenplan pls, i write in it
+edit_file|open log.txt i wanna delete one line inside
+edit_file|remove the second paragraph from essay2.txt, open it
+edit_file|continue writing on thesis.txt
+edit_file|correct the spelling in thanks.txt
+edit_file|lets hack on blink.py
+edit_file|polish resignation.txt
+edit_file|is bad written the file intro, i will change it
+edit_file|edit the grocery one
+edit_file|make a new text file bikelog
+edit_file|touch up the menu file
+edit_file|open for write the file notes-exam.txt
+edit_file|prices.csv has old numbers, lemme edit
+edit_file|i wanna put more text inside trip.md
+edit_file|create script backup.sh
+edit_file|go change the title in report.txt
+edit_file|modify gifts.txt
+edit_file|mess around with the code in game.bas
+edit_file|draft a new document called complaint
+edit_file|fix the date inside minutes.txt
+edit_file|type up a new file seeds.txt
+edit_file|open quotes.txt in edit mode
+copy_file|copy todo.txt to todo-bak.txt
+copy_file|make a copy of recipe.md
+copy_file|duplicate plan.txt
+copy_file|back up budget.csv
+copy_file|i wanna clone letter.txt
+copy_file|save a second copy of thesis.txt
+copy_file|copy main.c as main-old.c
+copy_file|gimme a twin of config.ini
+copy_file|backup the diary before i ruin it
+copy_file|cp notes.txt notes2.txt
+copy_file|put a copy of invoice-44 in archive
+copy_file|dupe the lyrics file
+copy_file|i need report.txt two times
+copy_file|make safe copy from essay
+copy_file|replicate menu.txt as menu-summer.txt
+copy_file|keep the original of speech.txt and make another one
+copy_file|copy gifts into the folder xmas
+copy_file|one more of packing.txt pls, call it packing-ski
+copy_file|stash a backup of blink.py
+copy_file|can u copy contract.txt
+copy_file|before editing, copy the schedule file
+copy_file|address.txt also should exist in backup, keep it here too
+copy_file|xerox readme for me
+copy_file|photocopy of chapter3 to drafts
+copy_file|i want the same file twice, rules.txt
+copy_file|reuse template.txt as letter-bank.txt, keep template
+copy_file|snapshot of data.log under data-friday.log
+copy_file|copy that story to story-v2
+copy_file|duplicate the folder file seeds.txt into garden
+copy_file|make me an extra copy of passwords-hint
+copy_file|send a copy of trip.md to the folder travel
+copy_file|preserve a version of poem.txt before changes
+copy_file|mirror game.bas into old-stuff
+copy_file|lemme copy homework.txt for my brother
+copy_file|backup copy of wedding-list pls
+copy_file|quotes.txt copy it
+copy_file|clone the workout plan to a new name
+copy_file|i gotta keep a spare of cv.txt
+copy_file|copy hello.bas to test.bas and leave the first
+copy_file|pls make duplicate from the file minutes
+copy_file|double up bikeparts.txt
+copy_file|a second prices.csv would be nice
+copy_file|save cheatsheet also as cheatsheet-old
+copy_file|take a backup of intro
+copy_file|grab a copy of manual.txt into lab
+copy_file|fork essay2.txt into essay3.txt
+copy_file|yo back up my novel file
+copy_file|same content new file, base it on cover.txt
+copy_file|copy of dentist.txt in the folder health
+copy_file|replicate the file warranty
+rename_file|rename todo.txt to done.txt
+rename_file|report.txt should be called final.txt
+rename_file|move letter.txt into archive
+rename_file|shift budget.csv to the tax folder
+rename_file|call plan.txt something else, like roadmap.txt
+rename_file|change the name of essay to essay-v2
+rename_file|mv main.c main_old.c
+rename_file|stick invoice-44 in the invoices folder
+rename_file|chuck poem.txt over into drafts
+rename_file|ideas.txt deserves a better name, brainstorm.txt
+rename_file|i wanna rename the folder pics to photos
+rename_file|relocate diary.txt to private
+rename_file|retitle chapter3.txt as chapter4.txt
+rename_file|drag seeds.txt into garden
+rename_file|the file untitled needs name shopping
+rename_file|transfer contract.txt to clients, dont keep it here
+rename_file|movies.txt is now watchlist.txt
+rename_file|put readme inside the lab folder instead
+rename_file|can u move gifts to xmas
+rename_file|change filename of speech to toast
+rename_file|i misspelled recipie.txt, make it recipe.txt
+rename_file|name of log.txt must be log-may.txt
+rename_file|send lyrics.txt to the band folder and remove from here
+rename_file|file menu.txt to kitchen
+rename_file|relabel data1 as data-clean
+rename_file|move the whole scratch folder into old-stuff
+rename_file|config.ini gets renamed config.bak
+rename_file|reorganize, quotes.txt goes under school
+rename_file|get trip.md out of here and into travel
+rename_file|swap the name notes.txt for journal.txt
+rename_file|yo rename blink.py to led.py
+rename_file|i want that cv.txt is named resume.txt
+rename_file|address list should go in contacts folder
+rename_file|please to move the file story in books
+rename_file|push homework.txt down into school
+rename_file|new name for game.bas, snake.bas
+rename_file|migrate rules.txt to the folder house
+rename_file|essay3 should live in thesis now
+rename_file|cheatsheet, rename it to tips
+rename_file|pull schedule.txt up one folder
+rename_file|hey manual.txt belongs in docs, shift it
+rename_file|call the folder stuff junk-drawer from now
+rename_file|wrong name, packing.txt is really moving.txt
+rename_file|toss prices.csv into the shop dir
+rename_file|have wedding-list renamed guests
+rename_file|turn draft2.txt into draft-final.txt by name
+rename_file|minutes.txt to meetings folder
+rename_file|hello.bas must become intro.bas
+rename_file|refile dentist.txt under health
+rename_file|change thanks to thank-you, the file
+delete_file|delete todo.txt
+delete_file|rm old.log
+delete_file|nuke the drafts folder
+delete_file|trash letter.txt
+delete_file|get rid of budget-old.csv
+delete_file|kill that file junk.txt
+delete_file|wipe out plan.txt
+delete_file|i dont need recipe.md anymore, bye
+delete_file|erase diary.txt
+delete_file|remove the scratch folder
+delete_file|chuck invoice-44 in the bin
+delete_file|throw away poem.txt
+delete_file|obliterate the tmp dir
+delete_file|essay-v1 can go
+delete_file|lose the file test.bas
+delete_file|destroy secrets.txt
+delete_file|lemme delete main_old.c
+delete_file|yeet that notes2 file
+delete_file|clear out the folder old-stuff, remove it fully
+delete_file|ex boyfriend letter.txt, gone pls
+delete_file|speech.txt is useless now, remove it
+delete_file|i want to eliminate data.log
+delete_file|please to erase the file menu
+delete_file|drop the file gifts.txt
+delete_file|dispose of warranty.txt
+delete_file|scrap chapter2.txt
+delete_file|can u del config.bak
+delete_file|ditch the old backup file
+delete_file|file called asdf, remove it
+delete_file|the folder empty-thing should disappear
+delete_file|get that duplicate trip-copy.md off my disk
+delete_file|purge lyrics-draft
+delete_file|unlink blink.py
+delete_file|away with seeds.txt
+delete_file|shred passwords-hint.txt
+delete_file|dont wanna see movies.txt ever again, delete
+delete_file|clean away the file crash.dmp
+delete_file|bin the wedding-list
+delete_file|remove permanently quotes.txt
+delete_file|rmdir photos-raw
+delete_file|cancel the file contract.txt from memory of the disk
+delete_file|that story was terrible, delete the file
+delete_file|throw out cheatsheet
+delete_file|zap schedule.txt
+delete_file|axe the games folder
+delete_file|get ride of homework.txt
+delete_file|discard draft3
+delete_file|free up space, delete bigdump.bin
+delete_file|minutes.txt must be removed
+delete_file|toss the file prices.csv for good
+make_folder|new folder demo
+make_folder|make a folder called recipes
+make_folder|mkdir projects
+make_folder|create directory archive
+make_folder|i need a folder for taxes
+make_folder|gimme a new dir named lab
+make_folder|folder for vacation photos pls
+make_folder|start a folder called thesis
+make_folder|lemme make a drafts folder
+make_folder|add a directory backup
+make_folder|new dir music ideas
+make_folder|set up a folder for the band
+make_folder|i wanna have a folder garden
+make_folder|build me a folder named school
+make_folder|open up a new folder work, it doesnt exist
+make_folder|a folder for invoices would help
+make_folder|can u make folder kitchen stuff
+make_folder|we need one directory for clients
+make_folder|create the folder of letters
+make_folder|make a place called sketches to keep files
+make_folder|new subfolder old inside here
+make_folder|folder named robot parts
+make_folder|prepare a directory for tax 2026
+make_folder|put a new folder here, call it travel
+make_folder|spawn a dir tmp
+make_folder|i want to create a carpet named wedding
+make_folder|whip up a folder for bike stuff
+make_folder|these files need a home, make folder misc
+make_folder|establish a folder reports
+make_folder|make me games directory
+make_folder|new folder for grandma recipes
+make_folder|folder health, create
+make_folder|insert a new folder photos
+make_folder|mk a dir called code
+make_folder|add folder meetings
+make_folder|yo new folder side hustle
+make_folder|should have a folder for novel, make it
+make_folder|please create one folder with name diary
+make_folder|another folder, this one books
+make_folder|empty folder called staging
+make_folder|throw together a dir for seeds catalog
+make_folder|organize time, create folder receipts
+make_folder|i need somewhere to group the lyrics, new folder songs-mine
+make_folder|construct folder contracts
+make_folder|folder called stuff, make
+make_folder|gotta have a pets folder
+make_folder|create dir homework-june
+make_folder|make room for a folder shop
+make_folder|directory named experiments pls
+make_folder|new folder yoga
+find_text|find the word dentist in my files
+find_text|search my notes for password
+find_text|where did i write about the plumber
+find_text|which file mentions tomatoes
+find_text|look for invoice in all my files
+find_text|grep warranty
+find_text|i wrote a phone number somewhere, find marta
+find_text|search files for meeting
+find_text|find where i put the wifi code in my notes
+find_text|any file talking about pasta
+find_text|locate the text budget inside my stuff
+find_text|dig through my notes for bike lock
+find_text|did i ever note something about paris
+find_text|hunt down the line with deadline
+find_text|search inside my documents for rent
+find_text|find todo in the files
+find_text|where is that sentence about the blue whale in my texts
+find_text|my notes, anything about kevin
+find_text|scan everything for the word refund
+find_text|which of my files has the serial number
+find_text|u find me gluten in the recipes
+find_text|i dont remember which file has the recipe with lentils
+find_text|look up isbn in my own notes
+find_text|seek the word urgent
+find_text|find mentions of grandpa
+find_text|search locally for router login
+find_text|where have i written garage
+find_text|files containing the word visa pls
+find_text|lemme search my stuff for yoga
+find_text|is there a note about the car insurance number
+find_text|track down where i mentioned oscar
+find_text|do any of my files say vaccine
+find_text|find text shoe size
+find_text|search into my files the word contract
+find_text|pinpoint the file with the coordinates
+find_text|find my old note on sourdough
+find_text|look through notes for gift ideas for ana
+find_text|show me every line with error in my files
+find_text|whats the file where i talk about solar panels
+find_text|search for int main in the code
+find_text|i noted the locker code, search it
+find_text|comb my files for passport
+find_text|rummage my notes for the movie title i liked
+find_text|find "blue door" in anything
+find_text|who did i mention with the word landlord, search files
+find_text|fish out the lines about taxes from my stuff
+find_text|query my notes for thermostat
+find_text|have i got something written on compost, search
+find_text|find which text has lucia address
+find_text|search all documents about the word tuning
+add_note|note buy milk
+add_note|jot down call the plumber tuesday
+add_note|remember that the locker code is 4412
+add_note|write this down, dentist moved to friday
+add_note|add a note feed the cat at night
+add_note|take a note pls, return library book
+add_note|dont let me forget the gas bill
+add_note|keep in mind marta likes green tea
+add_note|save this thought, app idea for bikes
+add_note|note to self water the basil
+add_note|scribble down 3 eggs and flour
+add_note|new note the car is on level 2
+add_note|put in my notes that i owe leo 5 euros
+add_note|memorize that my shoe size is 43
+add_note|jot the wifi code of the cafe is beanbeanbean
+add_note|quick note, ask boss about holidays
+add_note|gotta remember to stretch more
+add_note|record that the meter reads 2231
+add_note|stick a note saying defrost chicken
+add_note|lemme note something, pay rent in cash
+add_note|log that i ran 5 km today
+add_note|add to my notes new passport photo needed
+add_note|remember for me the movie dune
+add_note|please to write down that ana arrives by train
+add_note|note down the recipe needs more salt
+add_note|pin this, gift for dad is a fishing hat
+add_note|chuck this in notes, check tyre pressure
+add_note|i wanna save a reminder text no time just buy batteries
+add_note|make a note about renewing the domain
+add_note|mark down that the heater was fixed
+add_note|write in notes order printer ink
+add_note|for later, try that ramen place
+add_note|one more note, sofa is 180 cm wide
+add_note|put down that julia is allergic to nuts
+add_note|u remember i parked behind the bakery
+add_note|store this line, seeds go in march
+add_note|keep a record the plumber charged 60
+add_note|note this password hint blue elephant
+add_note|important, bring charger to the office
+add_note|add note idea for story a lighthouse keeper
+add_note|remember the neighbor has my spare key
+add_note|drop a note that we are out of coffee
+add_note|jot book recommendation the overstory
+add_note|save to notes bus 27 goes to the clinic
+add_note|i should not forget, email hugo back
+add_note|take this down, garage door sticks in winter
+add_note|append a note with the word sunscreen
+add_note|noting that the warranty ends in june
+add_note|just remember these numbers 8 15 23
+add_note|write it somewhere, the fish food is under the sink
+open_notes|show my notes
+open_notes|open notes
+open_notes|what did i write down
+open_notes|lemme see my notes
+open_notes|my notes pls
+open_notes|read back the notes
+open_notes|what was on my list of notes
+open_notes|pull up the notes
+open_notes|i wanna check my notes
+open_notes|whats in my notebook
+open_notes|display all notes
+open_notes|gimme the notes
+open_notes|see what i jotted
+open_notes|any notes saved
+open_notes|what reminders did i scribble
+open_notes|notes
+open_notes|bring up everything i noted
+open_notes|let me look at the things i told u to remember
+open_notes|what did i ask you to remember
+open_notes|u have notes from me right, show
+open_notes|open my jottings
+open_notes|i noted something yesterday, show the notes
+open_notes|the notes page please
+open_notes|can i view my memos
+open_notes|list the notes i took
+open_notes|what things are written in my notes
+open_notes|go to my notes
+open_notes|read my memos out on screen
+open_notes|show the last thing i noted
+open_notes|i wanna see the note pile
+open_notes|peek at my notes
+open_notes|did i save any notes, open them
+open_notes|all my little notes now
+open_notes|flip through the notebook
+open_notes|what is inside the notes of me
+open_notes|bring the notepad
+open_notes|memo list
+open_notes|scroll my notes
+open_notes|check the notes i keep
+open_notes|yo notes on screen
+open_notes|remind me what i wrote in notes
+open_notes|review my noted stuff
+open_notes|i need to consult my annotations
+open_notes|my head is empty, show the notes
+open_notes|print the notes i made
+open_notes|where are my notes, open them
+open_notes|want to see the notes
+open_notes|take a look to my notes
+open_notes|view note list
+open_notes|my saved notes, show em
+clear_screen|clear
+clear_screen|clear the screen
+clear_screen|wipe the screen
+clear_screen|cls pls
+clear_screen|clean up the display
+clear_screen|too much text, make it blank
+clear_screen|this screen is a mess, clear it
+clear_screen|empty the screen
+clear_screen|get all this junk off the display
+clear_screen|blank slate pls
+clear_screen|erase what is shown on screen
+clear_screen|remove the text from the monitor
+clear_screen|i cant see anything with all this, tidy the screen
+clear_screen|fresh screen
+clear_screen|sweep the terminal
+clear_screen|flush the display
+clear_screen|lemme start on a clean screen
+clear_screen|screen full of garbage, wipe
+clear_screen|reset the view to empty
+clear_screen|hide all this output
+clear_screen|nuke the screen content
+clear_screen|make the screen clean again
+clear_screen|get rid of the old text on screen
+clear_screen|yo clear this
+clear_screen|black screen with just the prompt pls
+clear_screen|clear terminal
+clear_screen|scrub the display
+clear_screen|i want the screen empty
+clear_screen|clean the console
+clear_screen|all this scrolling stuff, take it away
+clear_screen|tidy up the screen
+clear_screen|delete the lines on the screen, not files
+clear_screen|can u clear what you printed
+clear_screen|wipe that before mom sees the screen
+clear_screen|start over visually
+clear_screen|screen clean now
+clear_screen|please to clean the screen
+clear_screen|vanish the text here
+clear_screen|clearing of screen
+clear_screen|no more clutter on display
+clear_screen|dust off the screen output
+clear_screen|throw away whats on the screen
+clear_screen|new clean page on the display
+clear_screen|shoo all this text
+clear_screen|clear it all from view
+clear_screen|i wanna a blank terminal
+clear_screen|enough output, clean
+clear_screen|take the words off the screen
+clear_screen|screen wipe
+clear_screen|make the display empty pls
+memory|how much ram is used
+memory|mem
+memory|memory usage pls
+memory|how much memory is free
+memory|hows the ram
+memory|am i running out of memory
+memory|show me ram stats
+memory|how full is the memory
+memory|is there enough ram left
+memory|what is eating memory
+memory|ram check
+memory|free memory amount
+memory|you feel slow, check ur memory
+memory|gimme memory numbers
+memory|how many kb of ram do we have left
+memory|whats the heap looking like
+memory|memory status
+memory|how loaded is your brain, ram wise
+memory|u got spare ram
+memory|report memory consumption
+memory|i wanna know the ram usage
+memory|used memory right now
+memory|can this thing take more, check ram
+memory|check how much memory the system takes
+memory|ram left
+memory|what about memory
+memory|tell me the free kilobytes of ram
+memory|are we low on memory
+memory|how is going the memory
+memory|ram usage of picoos
+memory|lemme see the memory meter
+memory|working memory, how much is occupied
+memory|how tight is ram after that video
+memory|memory report please
+memory|did something leak, show ram
+memory|size of available memory
+memory|whats my ram situation
+memory|so how much of the 520k is taken
+memory|show memory
+memory|is the ram full
+memory|quanto ram is free
+memory|how much headroom in ram
+memory|memory, how much you are using
+memory|stack and heap numbers pls
+memory|available ram
+memory|i need the memory info of this computer
+memory|print ram use
+memory|whats the memory footprint now
+memory|yo ram
+memory|do u still have memory
+help|help
+help|what can u do
+help|i need help
+help|how does this thing work
+help|show me the commands
+help|how do i use cp
+help|help with timer
+help|explain the mail command
+help|what commands are there
+help|im new here, guide me
+help|list of commands pls
+help|how to copy a file
+help|what does mv do
+help|teach me how to set an alarm
+help|whats the syntax of brightness
+help|how am i supposed to rename stuff
+help|manual for ssh
+help|instructions pls
+help|i dont know what to type
+help|what are my options here
+help|how does share work
+help|can you help me
+help|tell me how to use notes
+help|usage of grep
+help|what things can i ask you
+help|hows the calc command used
+help|show the help page
+help|im stuck, what can i write
+help|explain to me the command get
+help|how i can delete a file, teach
+help|what is the command for wifi
+help|help me with bt
+help|gimme the cheat list of commands
+help|is there a tutorial
+help|docs for yt
+help|what can this computer do for me
+help|how does one play music here
+help|u have a manual
+help|show all help
+help|what does the word tz mean as command
+help|help pls im confused
+help|which words do you understand
+help|how to use the stopwatch command
+help|command reference
+help|i want to learn what you can
+help|what should i type to see pictures, explain
+help|help find
+help|lemme read about the edit command
+help|how is working the pipe thing
+help|what are the possibilities of this system
+list_apps|apps
+list_apps|what apps are installed
+list_apps|list my programs
+list_apps|show me the apps
+list_apps|which programs do i have
+list_apps|what software is on this thing
+list_apps|installed apps pls
+list_apps|gimme the app list
+list_apps|whats installed
+list_apps|any apps on here
+list_apps|show installed programs
+list_apps|which applications are available on this machine
+list_apps|u got what programs
+list_apps|lemme see the apps
+list_apps|is the browser app installed
+list_apps|did the video player get installed, list apps
+list_apps|what programs live on this computer
+list_apps|app list
+list_apps|all the applications
+list_apps|i wanna know which apps i have
+list_apps|programs pls
+list_apps|names of installed stuff
+list_apps|what tools got added as apps
+list_apps|check installed software
+list_apps|which extra programs are loaded in flash
+list_apps|do i have any games installed, show apps
+list_apps|enumerate the apps
+list_apps|are there apps
+list_apps|what is the list of programs installed
+list_apps|show what has been installed
+list_apps|my apps
+list_apps|tell me the programs of this computer
+list_apps|whats in the app drawer
+list_apps|software inventory pls
+list_apps|can i see which apps exist here
+list_apps|how many apps do i got
+list_apps|which app are present
+list_apps|display the installed applications
+list_apps|the programs, show them
+list_apps|yo apps list
+list_apps|what did we install on this
+list_apps|is hello app there, show the apps
+list_apps|software list
+list_apps|view installed
+list_apps|any software besides the shell
+list_apps|let me have a look on the apps
+list_apps|what applications you carry
+list_apps|programs installed here now
+list_apps|listing of apps
+list_apps|open the list of my programs
+wifi_state|am i online
+wifi_state|whats my ip
+wifi_state|which network am i on
+wifi_state|wifi status
+wifi_state|is the internet connected
+wifi_state|do we have wifi
+wifi_state|what wifi is this
+wifi_state|are u connected
+wifi_state|my ip address pls
+wifi_state|hows the connection
+wifi_state|wifi
+wifi_state|show network info
+wifi_state|is the wifi working
+wifi_state|did it connect
+wifi_state|am i still on homenet
+wifi_state|what ip did i get
+wifi_state|net status
+wifi_state|check if im online
+wifi_state|connected or not
+wifi_state|name of the current network
+wifi_state|hows the wifi doing
+wifi_state|u online
+wifi_state|which ssid
+wifi_state|tell me the ip of this pico
+wifi_state|is there connection right now
+wifi_state|im not sure the internet is on
+wifi_state|what address does the router gave me
+wifi_state|are we on the office wifi or the phone one
+wifi_state|network check
+wifi_state|do i have net
+wifi_state|signal status of the wifi, am i joined
+wifi_state|current wifi name
+wifi_state|i need my ip for ssh from the laptop
+wifi_state|why nothing loads, am i connected
+wifi_state|yo is wifi up
+wifi_state|whats the status of the network link
+wifi_state|did the wifi drop
+wifi_state|am i offline
+wifi_state|on which wifi am i hooked
+wifi_state|internet yes or no
+wifi_state|ip
+wifi_state|what is my local address
+wifi_state|can u see the internet at the moment
+wifi_state|is connected the computer to any network
+wifi_state|wifi still alive
+wifi_state|show me the connection details
+wifi_state|have we got a link
+wifi_state|which hotspot is this
+wifi_state|did we reconnect
+wifi_state|online or what
+wifi_join|connect to homenet
+wifi_join|join wifi casalopez
+wifi_join|wifi connect pls
+wifi_join|get me online
+wifi_join|hook me up to the cafe network
+wifi_join|i wanna connect to tp-link_88
+wifi_join|join the hotel wifi
+wifi_join|connect me to my phone hotspot
+wifi_join|log into office-guest
+wifi_join|switch to the network movistar_4f2a
+wifi_join|lets get on wifi
+wifi_join|wifi on
+wifi_join|go online
+wifi_join|use the network called bluehouse
+wifi_join|reconnect to the internet
+wifi_join|attach to library_free
+wifi_join|i need internet, join sunflower-net
+wifi_join|connect wifi
+wifi_join|sign me into the airport wifi
+wifi_join|yo join vodafone7731
+wifi_join|put me on the upstairs network
+wifi_join|set up wifi
+wifi_join|new place, wanna connect to a network
+wifi_join|link up with grandmas-router
+wifi_join|please to connect at the network eduroam
+wifi_join|can u get on fritzbox
+wifi_join|hop on the neighbors wifi banana_lan
+wifi_join|wifi join pixel8
+wifi_join|connect the net
+wifi_join|switch wifi over to lab_2g
+wifi_join|pick a network and connect
+wifi_join|turn the wifi on and join attic
+wifi_join|i want to be online
+wifi_join|associate with skynet
+wifi_join|try again connecting to the router
+wifi_join|get this thing on the internet
+wifi_join|connect to the wifi with name ziggo-99
+wifi_join|offline again, get me back on
+wifi_join|network penguin, join it
+wifi_join|choose another wifi
+wifi_join|hotel-lobby is the wifi, use it
+wifi_join|log on to starbucks
+wifi_join|we moved, connect to newflat
+wifi_join|establish internet connection
+wifi_join|i gotta get on the guest network
+wifi_join|wifi up pls
+wifi_join|hook up to the van hotspot
+wifi_join|internet pls, connect
+wifi_join|enter to the wifi of my sister named nido
+wifi_join|join network
+wifi_off|wifi off
+wifi_off|disconnect the wifi
+wifi_off|turn off the internet
+wifi_off|go offline
+wifi_off|drop the network
+wifi_off|forget this wifi
+wifi_off|get me off the net
+wifi_off|kill the wifi
+wifi_off|stop the connection
+wifi_off|i wanna be offline
+wifi_off|shut down wifi
+wifi_off|disconnect from homenet
+wifi_off|forget the network casalopez
+wifi_off|leave the hotel wifi
+wifi_off|no more internet pls
+wifi_off|cut the connection
+wifi_off|switch wifi off
+wifi_off|unjoin
+wifi_off|erase the saved network
+wifi_off|yo disconnect
+wifi_off|enough internet for today, turn it off
+wifi_off|disable wireless
+wifi_off|unhook from the router
+wifi_off|dont remember this network anymore
+wifi_off|please to disconnect the net
+wifi_off|wifi down
+wifi_off|quit the wifi
+wifi_off|offline mode now
+wifi_off|i dont trust this network, get off it
+wifi_off|delete the saved wifi password
+wifi_off|pull the plug on the wifi
+wifi_off|detach from office-guest
+wifi_off|sever the net link
+wifi_off|can u turn wifi off
+wifi_off|close the internet connection
+wifi_off|stop using the cafe hotspot
+wifi_off|log off the network
+wifi_off|wireless off to save battery
+wifi_off|remove the wifi i had saved
+wifi_off|disconnect me right now
+wifi_off|power down the wifi
+wifi_off|get out of that network
+wifi_off|i want no connection
+wifi_off|bye bye wifi
+wifi_off|nuke the wifi settings
+wifi_off|take me offline
+wifi_off|the internet distracts me, cut it
+wifi_off|unlink the wlan
+wifi_off|stop wifi
+wifi_off|forget my router
+keyboard_connect|connect the keyboard
+keyboard_connect|bt keyboard pls
+keyboard_connect|is the keyboard connected
+keyboard_connect|hook up my keyboard
+keyboard_connect|reconnect the keyboard
+keyboard_connect|keyboard stopped typing, connect it again
+keyboard_connect|link the bluetooth keyboard
+keyboard_connect|wake up the keyboard connection
+keyboard_connect|my keyboard is on, grab it
+keyboard_connect|connect my logitech keys
+keyboard_connect|attach the wireless keyboard
+keyboard_connect|hows the keyboard link
+keyboard_connect|did the keyboard connect
+keyboard_connect|get the keyboard back
+keyboard_connect|i turned on the keyboard, connect
+keyboard_connect|keyboard status
+keyboard_connect|yo pick up my keyboard
+keyboard_connect|join with the saved keyboard
+keyboard_connect|is my bt keyboard there
+keyboard_connect|use the bluetooth keyboard now
+keyboard_connect|check the keyboard connection
+keyboard_connect|keyboard on pls
+keyboard_connect|i wanna type with the bluetooth one
+keyboard_connect|try the keyboard again
+keyboard_connect|it lost the keyboard, find it again
+keyboard_connect|please to connect the teclado
+keyboard_connect|sync up with my usual keyboard
+keyboard_connect|the keys dont respond, reconnect bt keyboard
+keyboard_connect|bring the keyboard online
+keyboard_connect|can u see my keyboard
+keyboard_connect|connect to the known keyboard
+keyboard_connect|keyboard connect
+keyboard_connect|plug in the keyboard wirelessly
+keyboard_connect|am i paired and connected with the keyboard
+keyboard_connect|restore keyboard link
+keyboard_connect|switch on the keyboard connection
+keyboard_connect|get talking to my keyboard
+keyboard_connect|bt
+keyboard_connect|hook the old keyboard back, same as always
+keyboard_connect|is the typing device linked
+keyboard_connect|reattach keyboard
+keyboard_connect|i need my keyboard working
+keyboard_connect|call the keyboard
+keyboard_connect|connect again with the keyboard of me
+keyboard_connect|keyboard, are u there
+keyboard_connect|resume the bluetooth keys
+keyboard_connect|my keyboard woke from sleep, take it
+keyboard_connect|link keyboard
+keyboard_connect|did we lose the keyboard or not
+keyboard_connect|the remembered keyboard, connect to it
+keyboard_pair|pair a new keyboard
+keyboard_pair|bt pair
+keyboard_pair|i got a new keyboard, set it up
+keyboard_pair|pair another keyboard
+keyboard_pair|add a different bluetooth keyboard
+keyboard_pair|search for a keyboard to pair
+keyboard_pair|put it in pairing for keyboards
+keyboard_pair|my new keychron is blinking, pair it
+keyboard_pair|register a second keyboard
+keyboard_pair|switch to another keyboard, pair it
+keyboard_pair|first time with this keyboard
+keyboard_pair|pairing mode for keyboard pls
+keyboard_pair|i bought a mini keyboard, hook it as new
+keyboard_pair|pair with the pink keyboard
+keyboard_pair|discover keyboards
+keyboard_pair|scan for a new keyboard
+keyboard_pair|learn this keyboard
+keyboard_pair|change keyboard, i want to use my sisters one
+keyboard_pair|setup new bluetooth keys
+keyboard_pair|yo pair this keyboard
+keyboard_pair|can u pair the office keyboard
+keyboard_pair|the keyboard from the drawer was never paired, do it
+keyboard_pair|start keyboard pairing
+keyboard_pair|i wanna introduce a new keyboard
+keyboard_pair|please to pair one keyboard new
+keyboard_pair|look for keyboards nearby
+keyboard_pair|bind a fresh keyboard
+keyboard_pair|swap in a replacement keyboard, pair
+keyboard_pair|enroll my foldable keyboard
+keyboard_pair|new teclado, pair it
+keyboard_pair|get a new keyboard going
+keyboard_pair|pair the keyboard again from zero
+keyboard_pair|other keyboard now, the black one
+keyboard_pair|do the pairing with a keyboard
+keyboard_pair|add keyboard
+keyboard_pair|i have a keyboard you dont know yet
+keyboard_pair|make friends with my new keyboard
+keyboard_pair|keyboard pairing
+keyboard_pair|borrowed a keyboard, pair it up
+keyboard_pair|find my brand new keyboard and remember it
+keyboard_pair|repair keyboard from scratch with pairing
+keyboard_pair|lemme pair the apple keyboard
+keyboard_pair|a different keyboard wants to join
+keyboard_pair|initial setup of a bt keyboard
+keyboard_pair|pair me a keyboard
+keyboard_pair|detect the new keyboard i switched on
+keyboard_pair|new kb, do the pairing dance
+keyboard_pair|connect for the first time my new keyboard
+keyboard_pair|hook me up to a keyboard u never met
+keyboard_pair|replace the keyboard, pair the next one
+keyboard_forget|forget the keyboard
+keyboard_forget|bt off
+keyboard_forget|unpair the keyboard
+keyboard_forget|remove my keyboard
+keyboard_forget|disconnect the keyboard
+keyboard_forget|delete the saved keyboard
+keyboard_forget|drop the bluetooth keyboard
+keyboard_forget|i dont want this keyboard anymore
+keyboard_forget|yo forget my keys device
+keyboard_forget|keyboard off pls
+keyboard_forget|kill the keyboard link
+keyboard_forget|stop remembering that keyboard
+keyboard_forget|detach the wireless keyboard
+keyboard_forget|erase keyboard pairing
+keyboard_forget|i sold my keyboard, forget it
+keyboard_forget|get rid of the paired keyboard
+keyboard_forget|unlink keyboard
+keyboard_forget|let go of the keyboard
+keyboard_forget|turn off the keyboard connection
+keyboard_forget|dismiss the logitech keyboard
+keyboard_forget|please to forget the teclado
+keyboard_forget|clear the keyboard from memory
+keyboard_forget|no more bluetooth keyboard
+keyboard_forget|wipe the keyboard pairing
+keyboard_forget|cut the keyboard off
+keyboard_forget|release my keyboard so the laptop can use it
+keyboard_forget|unbind the keyboard
+keyboard_forget|keyboard unpair now
+keyboard_forget|remove the pairing with the keys
+keyboard_forget|can u forget the old keychron
+keyboard_forget|the keyboard is broken, delete it from u
+keyboard_forget|disconnect bt keys
+keyboard_forget|dont auto connect to the keyboard anymore
+keyboard_forget|abandon the saved keyboard
+keyboard_forget|shut off keyboard bluetooth
+keyboard_forget|nuke the keyboard bond
+keyboard_forget|i wanna remove the keyboard device
+keyboard_forget|ditch the keyboard
+keyboard_forget|forget that pink keyboard
+keyboard_forget|keyboard goodbye
+keyboard_forget|deregister the keyboard
+keyboard_forget|stop the link with my keyboard
+keyboard_forget|yank the keyboard from the list
+keyboard_forget|i no longer use that keyboard, forget
+keyboard_forget|undo keyboard pairing
+keyboard_forget|close connection to keyboard
+keyboard_forget|throw away the keyboard pairing
+keyboard_forget|sever the keyboard
+keyboard_forget|disable the bt keyboard
+keyboard_forget|this keyboard must be forgotten
+sound_connect|connect my headphones
+sound_connect|bt sound
+sound_connect|pair the earbuds
+sound_connect|hook me up to the speaker
+sound_connect|i wanna use headphones
+sound_connect|connect the airpods
+sound_connect|sound over bluetooth pls
+sound_connect|pair my new headset
+sound_connect|link the jbl speaker
+sound_connect|earbuds are out of the case, connect
+sound_connect|headphones on
+sound_connect|get audio on my buds
+sound_connect|pair a speaker
+sound_connect|yo connect the headset
+sound_connect|put the sound in my headphones
+sound_connect|reconnect the earphones
+sound_connect|can u find my headphones and pair
+sound_connect|set up bluetooth audio
+sound_connect|attach the sony headphones
+sound_connect|my speaker is blinking, pair it
+sound_connect|i want to hear through the earbuds
+sound_connect|connect audio device
+sound_connect|switch audio to the speaker
+sound_connect|please to connect my auriculars
+sound_connect|get the headphones working
+sound_connect|pair bose qc
+sound_connect|join the soundbar
+sound_connect|use my wireless earbuds
+sound_connect|hearing thing, connect it
+sound_connect|sync the headphones
+sound_connect|add the kitchen speaker
+sound_connect|headset connect
+sound_connect|turn on headphone connection
+sound_connect|did my buds connect, hook them
+sound_connect|wanna listen on the big speaker, pair it
+sound_connect|link earphones again
+sound_connect|bluetooth speaker time
+sound_connect|search for headphones
+sound_connect|i bought new earbuds, set them up
+sound_connect|grab the headphones
+sound_connect|audio to bluetooth
+sound_connect|connect to the car speaker
+sound_connect|plug the headphones wirelessly
+sound_connect|call up my speaker over bt
+sound_connect|new speaker, pair please
+sound_connect|hook the buds
+sound_connect|lets have sound on the earbuds
+sound_connect|connect the thing for listening
+sound_connect|the headphones are waiting, pair them
+sound_connect|establish link with the headset
+sound_forget|forget the headphones
+sound_forget|bt sound off
+sound_forget|disconnect the earbuds
+sound_forget|unpair my speaker
+sound_forget|remove the headset
+sound_forget|drop the airpods
+sound_forget|i dont want sound on headphones anymore
+sound_forget|kill the speaker connection
+sound_forget|headphones off pls
+sound_forget|delete the saved earbuds
+sound_forget|let go of my buds so the phone takes them
+sound_forget|unlink the jbl
+sound_forget|stop using the bluetooth speaker
+sound_forget|erase the headphone pairing
+sound_forget|detach the headset
+sound_forget|yo forget my earbuds
+sound_forget|release the speaker
+sound_forget|no more bluetooth audio
+sound_forget|get the sound off my headphones and forget them
+sound_forget|i lost my earphones, remove them
+sound_forget|turn off headphone link
+sound_forget|cut the speaker
+sound_forget|please to disconnect the auriculars
+sound_forget|dismiss the sony headset
+sound_forget|clear the saved audio device
+sound_forget|remove pairing of soundbar
+sound_forget|shut the earbuds connection
+sound_forget|forget that kitchen speaker
+sound_forget|stop remembering my buds
+sound_forget|unbind headphones
+sound_forget|disconnect audio device
+sound_forget|dont connect to the speaker again
+sound_forget|ditch the headset
+sound_forget|wipe the sound device
+sound_forget|close link with headphones
+sound_forget|can u unpair the bose
+sound_forget|i gave away the speaker, forget it
+sound_forget|take the headphones off the list
+sound_forget|disable bluetooth sound
+sound_forget|deregister earbuds
+sound_forget|throw out the headphone pairing
+sound_forget|separate from the speaker
+sound_forget|sever the headset link
+sound_forget|earbuds goodbye
+sound_forget|get rid of the paired headphones
+sound_forget|speaker disconnect now
+sound_forget|quit the headphones
+sound_forget|undo the earbuds pairing
+sound_forget|nuke the speaker bond
+sound_forget|im done with the headset, unhook it
+ping|ping google.com
+ping|is github up
+ping|does nas.local answer
+ping|check if the server is alive
+ping|can u reach 192.168.1.1
+ping|is wikipedia responding
+ping|test if raspberrypi answers
+ping|poke the router
+ping|is my laptop awake
+ping|see if example.org replies
+ping|ping the printer
+ping|whats the latency to 8.8.8.8
+ping|is that site down or just me, mybakery.es
+ping|knock on fileserver
+ping|does the pi in the garage respond
+ping|are u able to reach debian.org
+ping|check the host atlas is alive
+ping|send a ping to mom-pc
+ping|how fast answers cloudflare.com
+ping|is nas reachable
+ping|yo is reddit down
+ping|test connection to bigbox.lan
+ping|does anyone home at 10.0.0.5
+ping|can we talk with the computer named turing
+ping|see whether hn is answering
+ping|is the webserver dead
+ping|verify that shop.example.net responds
+ping|i wanna know if the camera at 192.168.0.40 is on
+ping|round trip time to openbsd.org
+ping|is alive the machine zeus
+ping|make a ping at duckduckgo
+ping|did my vps come back, check it answers
+ping|probe the gateway
+ping|check reply from tv.local
+ping|is there life at minecraft.myhost.net
+ping|hows the response of kernel.org
+ping|the printer seems dead, is it answering
+ping|nudge the home server
+ping|can you reach the office pc
+ping|whether weather.com is up
+ping|give a ping to hermes
+ping|is the other pico reachable
+ping|does the thermostat host reply
+ping|see if my domain answers
+ping|test if 1.1.1.1 is responding
+ping|ring the server basil and see if it replies
+ping|is archive.org working or not answering
+ping|check liveness of db01
+ping|ping pls octopus.local
+ping|did the reboot finish, does it answer jupiter
+calc|12*9
+calc|what is 345 plus 678
+calc|calculate 15% of 80
+calc|how much is 144 divided by 12
+calc|sum 3 7 and 22
+calc|7 times 8
+calc|do the math 1000-377
+calc|whats half of 1234
+calc|square of 23
+calc|whats 2 to the power of 10
+calc|gimme 99*99
+calc|quick, 58+67
+calc|split 87 euros between 3
+calc|compute 4.5 times 12
+calc|hows much is 3 dozen
+calc|(14+6)*3
+calc|add up 120 and 340 and 55
+calc|u can do 1024/16 right
+calc|what gives 17 x 23
+calc|subtract 19 from 200
+calc|how much is 21 percent of 1500
+calc|multiply 6 by 46
+calc|division 500 by 8
+calc|i need the result of 9*9*9
+calc|whats the total of 12.50 and 7.99
+calc|tip of 10% on 46
+calc|triple of 215
+calc|250 minus 75 plus 30
+calc|if 4 tickets cost 13 each how much
+calc|convert 90 minutes to hours, divide by 60
+calc|how much makes 33 and 67
+calc|calc 8*(5+2)
+calc|average of 6 8 and 10
+calc|yo whats 1999*3
+calc|work out 45000/12
+calc|solve 81/9+4
+calc|double 768
+calc|one third of 900
+calc|do a sum for me, 14 29 31
+calc|how many is 24*365
+calc|the difference between 2026 and 1987
+calc|price 60 with 25% off
+calc|what result 5.5+4.75
+calc|times table thing, 13 by 14
+calc|rent 750 by 4 people, each one pays
+calc|100/7
+calc|please to multiply 320 with 15
+calc|arithmetic 2+2*2
+calc|120 km at 80 per hour, divide
+calc|whats 18 squared
+open_site|open wikipedia.org
+open_site|go to news.ycombinator.com
+open_site|web example.com
+open_site|load the site bbc.com
+open_site|visit github.com/torvalds
+open_site|pull up lite.cnn.com
+open_site|browse to text.npr.org
+open_site|show me the page wttr.in
+open_site|i wanna read openbsd.org
+open_site|open the website of my bakery, panrico.es
+open_site|surf to sr.ht
+open_site|take me to the url gnu.org
+open_site|lemme check elpais.com
+open_site|bring up raspberrypi.com
+open_site|open page 68k.news
+open_site|navigate to kernel.org
+open_site|get on lobste.rs
+open_site|show info.cern.ch
+open_site|yo open reddit.com
+open_site|enter in the web marginalia.nu
+open_site|can u load motherfuckingwebsite.com
+open_site|i need the page docs.python.org
+open_site|view the homepage of debian.org
+open_site|hop to sqlite.org
+open_site|fire up the browser on neverssl.com
+open_site|read frogfind.com pls
+open_site|go visit my blog at tinyowl.net
+open_site|open http://192.168.1.1
+open_site|the link arxiv.org/abs/1706, open it
+open_site|please to show the site rae.es
+open_site|display xkcd.com
+open_site|check out the page of danluu.com
+open_site|put weather.gov on screen
+open_site|website climbing-club.org pls
+open_site|open up hackaday.com
+open_site|i want to look at mozilla.org
+open_site|access the portal myschool.edu
+open_site|surf the page of suckless.org
+open_site|head to archlinux.org
+open_site|load up cafe-luna.com/menu
+open_site|pop open the site timetable.metro.info
+open_site|browse seedshop.co.uk
+open_site|get me the webpage of lwn.net
+open_site|open the recipe page at nonnascooking.it
+open_site|jump to plaintextsports.com
+open_site|on the web go to iana.org
+open_site|read the article at blog.fefe.de
+open_site|show webpage nasa.gov
+open_site|go on duck.com
+open_site|open the address zombo.com
+download|download example.com/file.txt
+download|get http://files.org/manual.pdf
+download|grab that zip from mysite.net/pack.zip
+download|save the file from gnu.org/gpl.txt
+download|fetch wttr.in/madrid into a file
+download|i wanna download song.mp3 from tunes.net
+download|pull down the script at sr.ht/~leo/run.bas
+download|snag the image cats.io/tom.jpg
+download|store this url as a file, pastebin.com/raw/abc
+download|dl ftpmirror.org/notes.md
+download|get me a copy of rfc 1149 from ietf.org/rfc/rfc1149.txt on disk
+download|save robots.txt of kernel.org
+download|yo grab example.net/data.csv
+download|download the list at city.gov/bus.txt
+download|bring the file from my server nas.local/backup.tar
+download|keep a local copy of the page lwn.net/index.html
+download|wget seeds.co/catalog.txt
+download|i need that ebook on my disk, books.org/dracula.txt
+download|can u save the firmware from vendor.com/fw.bin
+download|suck down the logfile from 10.0.0.2/sys.log
+download|pls download recipes.it/lasagna.txt
+download|fetch and save dict.net/words.txt
+download|take the file of the internet tinyowl.net/logo.bmp
+download|obtain the schedule from school.edu/horario.txt
+download|copy from the web to here, raw.host.io/main.c
+download|load into storage the file at d.pr/quotes
+download|get the lyrics file from band-page.com/lyrics.txt
+download|retrieve report.pdf from intranet.co
+download|put on my disk what is at games.zone/snake.bas
+download|downloading of maps.org/city.gpx pls
+download|save as fonts.txt the thing at fonts.dev/list
+download|i want the csv of prices from shop.io/prices.csv
+download|rip the text from poems.org/neruda.txt into a file
+download|grab a file off the net
+download|offline copy of howto.org/knots.txt
+download|transfer from web the archive old.net/pics.zip
+download|pull that url into my files, gist.io/x9
+download|get file gutenberg.org/pg84.txt
+download|yoink hackers.net/zine.txt
+download|download it, the patch at diff.co/fix.patch
+download|mirror one file from repo.org/readme
+download|please to get the document form.gov/tax.pdf
+download|stash the json from api.open-data.io/air.json
+download|lemme have feeds.net/rss.xml saved
+download|acquire the config sample from apps.sh/sample.ini
+download|i gotta save that installer from tools.org/setup.sh
+download|snatch the ascii art at art.sx/owl.txt
+download|receive the file from web, cloud.me/abc123
+download|save clinic.org/hours.txt for reading later
+download|internet file to local, weather.io/today.txt
+share|share todo.txt
+share|send report.txt to my phone
+share|i wanna move photos from phone to here
+share|share files with the phone
+share|get this file onto my iphone
+share|upload from my mobile
+share|phone needs budget.csv
+share|beam recipe.md to the cellphone
+share|open sharing
+share|let me send a picture from my phone to this computer
+share|start the share page
+share|transfer notes to my android
+share|i have a file on the phone, i want it here
+share|put essay.txt where my phone can grab it
+share|share this folder with my mobile
+share|send stuff between phone and pico
+share|my friend phone wants lyrics.txt, serve it
+share|chuck the packing list over to my phone
+share|receive a file from the cellphone
+share|backup everything to my phone
+share|gimme the qr or address so phone can upload
+share|serve my files to the phone over wifi
+share|file exchange with mobile
+share|throw invoice-44 to my phone
+share|from phone to computer, a text
+share|can u share the drafts folder
+share|move the contract to my telefono
+share|i need to paste a link from my phone into here
+share|let the phone download gifts.txt
+share|export diary to phone
+share|import the song list from my mobile
+share|hand over manual.txt to the phone
+share|push schedule.txt to my smartphone
+share|sync a couple files with the handset
+share|pls open the door for uploads from phone
+share|phone to pico transfer
+share|i want my files visible on the phone browser
+share|shoot the poem to my cell
+share|ship cv.txt to my phone so i can attach it
+share|copy wedding-list to my mobile
+share|drop a zip from the phone into here
+share|make shopping.txt available on my phone
+share|airdrop style, send readme to phone
+share|get all files as zip on the phone
+share|my phone has the recipe, bring it over
+share|pass thesis.txt to the tablet
+share|share the speech
+share|lemme take minutes.txt with me on the phone
+share|exchange documents with my cellular
+share|serve up the zine file for the phone
+update|update
+update|update picoos
+update|install the new version
+update|upgrade yourself
+update|get the latest picoos
+update|is there a newer version, install it
+update|update the system
+update|you are old, update
+update|new firmware pls
+update|upgrade the os
+update|pull the latest release of picoos and install
+update|bring yourself up to date
+update|yo update urself
+update|apply the update
+update|i wanna the newest version of this os
+update|system upgrade
+update|fetch the new build and flash it
+update|refresh picoos to latest
+update|can u update ur software
+update|install updates
+update|get the fresh picoos
+update|move to the next version
+update|software update now
+update|upgrade to the recent release
+update|please to update the computer
+update|run the updater
+update|new version of you exists, take it
+update|patch yourself
+update|time for an upgrade
+update|renew the os
+update|latest features pls, install the new picoos
+update|do the os update over wifi
+update|reinstall with the newer one
+update|update from update.bin
+update|flash the newest release
+update|make picoos current
+update|check for updates and put them
+update|level up the system
+update|get ur new release
+update|install newer picoos from the net
+update|i need the bugfix version, update
+update|self update
+update|upgrade firmware
+update|dont stay outdated, update
+update|os update
+update|the new picoos came out, install
+update|bump the version of the system
+update|modernize this computer
+update|load the latest system
+update|update everything on picoos

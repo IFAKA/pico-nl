@@ -2,10 +2,10 @@ wifi_join|could you please connect me to the wifi
 wifi_join|i want to be online
 wifi_join|wifi on please
 wifi_join|link up to my router
-wifi_leave|turn wifi off please
-wifi_leave|i want to disconnect from the wifi
-wifi_leave|take me offline
-wifi_leave|stop using the network
+wifi_off|turn wifi off please
+wifi_off|i want to disconnect from the wifi
+wifi_off|take me offline
+wifi_off|stop using the network
 wifi_state|do i have an ip address
 wifi_state|am i online right now
 wifi_state|is my wifi working
@@ -18,22 +18,20 @@ list_files|what files are on this disk
 list_files|show me everything saved
 list_files|list the files please
 list_files|show what is in the folder
-remove|delete the file notes
-remove|please remove that file
-remove|i want to delete a file
-remove|erase my note
-rename|rename notes to todo
-rename|change the name of that file
-rename|i want to rename a file
-mkdir|make a folder called logs
-mkdir|create a new directory please
-mkdir|i need a new folder
-edit|edit the file notes
-edit|open the editor
-edit|let me write a note
-edit|i want to edit a file
-time|what time is it
-time|how long have you been running
+delete_file|delete the file notes
+delete_file|please remove that file
+delete_file|i want to delete a file
+rename_file|rename notes to todo
+rename_file|change the name of that file
+rename_file|i want to rename a file
+make_folder|make a folder called logs
+make_folder|create a new directory please
+make_folder|i need a new folder
+edit_file|edit the file notes
+edit_file|open the editor
+add_note|let me write a note
+edit_file|i want to edit a file
+date|what time is it
 video|play a video
 video|i want to watch a youtube video
 video|search youtube for cats
@@ -45,36 +43,34 @@ help|what can i type here
 help|show me the commands
 -|what is the weather like
 -|tell me a joke
--|how tall is mount everest
--|play some music
+web_search|how tall is mount everest
+music|play some music
 -|call my mother
 timer|set a timer for ten minutes
 -|turn on the light in the kitchen
 -|write a poem about the sea
--|what is the meaning of life
+web_search|what is the meaning of life
 -|good morning
 -|thank you
--|who is the president
+web_search|who is the president
 -|order a pizza
--|send a message to john
 -|translate this to french
 -|i am bored
 -|open the garage door
--|how do i bake bread
--|what day is it tomorrow
-note|remind me to buy milk
+web_search|how do i bake bread
+date|what day is it tomorrow
+add_note|remind me to buy milk
 -|how are you
 -|what is your name
 calc|calculate 12 times 15
-web|read me the news
 -|i like pizza
 timer|set a 25 minute timer
 alarm|wake me up at 6:30 tomorrow
 calendar|show me the calendar
 calc|what is 6 * 7
 stopwatch|start the stopwatch
-web|search for pico projects
-note|take a note buy bread
+web_search|search for pico projects
+add_note|take a note buy bread
 find_text|where did i jot the plumber number
 find_text|which file has the recipe for soup
 find_text|search my notes for passport
